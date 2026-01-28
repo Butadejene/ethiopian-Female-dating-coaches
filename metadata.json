@@ -1,0 +1,9 @@
+
+{
+  "name": "Ethiopian Female Dating Coaches",
+  "description": "A premier platform connecting elite Ethiopian female dating coaches with male clients seeking culturally-aware dating guidance and relationship advice.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
